@@ -4,12 +4,12 @@ import ContactForm from "@/components/ContactForm";
 const WHATSAPP_URL = "https://wa.me/56900000000?text=Hi%20Caf%C3%A9%20Andino!";
 
 const MENU = [
-  { name: "Andean Espresso", image: "https://images.unsplash.com/photo-1755284489379-e32c84a185ec?w=800&q=75&fm=jpg&fit=crop", price: "$2.900", desc: "Single origin, notes of cacao and panela." },
-  { name: "Cappuccino", image: "https://images.unsplash.com/photo-1524671710025-d79530c2f957?w=800&q=75&fm=jpg&fit=crop", price: "$3.500", desc: "Velvety milk foam over a double shot." },
-  { name: "Cold Brew", image: "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?w=800&q=75&fm=jpg&fit=crop", price: "$3.900", desc: "Steeped 18 hours, smooth and refreshing." },
-  { name: "Alfajor de la Casa", image: "https://images.unsplash.com/photo-1611755257881-842a74333310?w=800&q=75&fm=jpg&fit=crop", price: "$2.200", desc: "Homemade, filled with dulce de leche." },
-  { name: "Avocado Toast", image: "https://images.unsplash.com/photo-1490091119006-59eb16fe739d?w=800&q=75&fm=jpg&fit=crop", price: "$4.900", desc: "Sourdough, avocado, tomato and olive oil." },
-  { name: "Cheesecake", image: "https://images.unsplash.com/photo-1695088957322-e253097aa640?w=800&q=75&fm=jpg&fit=crop", price: "$3.800", desc: "Creamy, with a berry compote." },
+  { name: "Andean Espresso", image: "/menu/espresso.jpg", price: "$2.900", desc: "Single origin, notes of cacao and panela." },
+  { name: "Cappuccino", image: "/menu/cappuccino.jpg", price: "$3.500", desc: "Velvety milk foam over a double shot." },
+  { name: "Cold Brew", image: "/menu/cold-brew.jpg", price: "$3.900", desc: "Steeped 18 hours, smooth and refreshing." },
+  { name: "Alfajor de la Casa", image: "/menu/alfajor.jpg", price: "$2.200", desc: "Homemade, filled with dulce de leche." },
+  { name: "Avocado Toast", image: "/menu/avocado-toast.jpg", price: "$4.900", desc: "Sourdough, avocado, tomato and olive oil." },
+  { name: "Cheesecake", image: "/menu/cheesecake.jpg", price: "$3.800", desc: "Creamy, with a berry compote." },
 ];
 
 const TESTIMONIALS = [
