@@ -32,3 +32,9 @@ Import this repository in [Vercel](https://vercel.com/new); no extra configurati
 ---
 
 *Café Andino is a fictional business created for demo purposes.*
+
+## Photo credits
+
+All photos are free to use under the [Unsplash License](https://unsplash.com/license):
+hero by daan evers, espresso by Esra Afşar, cappuccino by Nathan Dumlao, cold brew by Blake Wisz,
+alfajor by Karolina Kołodziejczak, avocado toast by Caroline Attwood and cheesecake by Kelsey Todd.
